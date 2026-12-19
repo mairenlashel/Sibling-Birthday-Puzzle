@@ -709,14 +709,13 @@ $('clue-next').onclick = () => { if (!moving) afterClue(); };
      use backticks: `${FROM}, obviously`
 */
 const QUESTIONS = [
-  { q: 'Who is the best sibling?', a: [`${FROM}, obviously`, 'Me', 'We’re all equal'],
-    s: ['The machine agrees. The machine was built by ' + FROM + '.', 'The needle just left the paper.', 'Diplomatic. Also a lie.'] },
-  { q: 'How old do you feel?', a: ['Depends how I slept', 'Twenty-five', 'Exactly my age'],
-    s: ['Painfully true.', 'Your knees have submitted a statement.', 'Nobody has ever felt exactly their age.'] },
-  { q: 'You just texted “on my way.” Where are you?', a: ['In a towel', 'In the car', 'Five minutes out'],
-    s: ['Finally, some honesty.', 'The parked one?', 'You’ve been five minutes out since 2009.'] },
-  { q: 'Something got broken when we were kids. Who did it?', a: ['…Me', 'It was already like that', FROM],
-    s: ['A confession, after all these years.', 'It was not already like that.', `Nice try. ${FROM} wrote this test.`] },
+const QUESTIONS = [
+  { q: 'What rhymes with bagel?', a: ['fenagle', 'haggle'],
+    s: ['The machine agrees.', 'Ew. Wrong.'] },
+  { q: `I don't know about you, but I'm feeling...?`, a: ['Twenty-two', 'Thirty-two', 'Exactly my age'],
+    s: [`Aren't we all`, 'Your knees have submitted a statement.', 'Nobody has ever felt exactly their age.'] },
+  { q: 'What is an appropriate number of baths to take in a single day?', a: ['The limit does not exist', '1', '2'],
+    s: ['Amen.', `Let's boost those numbers.`, `Let's boost those numbers.`] },
 ];
 if (job.q && job.qa && job.qb) QUESTIONS.push({ q: job.q, a: [job.qa, job.qb, job.qc].filter(Boolean), s: ['The truth comes out.', 'The needle says no.', 'You know that’s not right.'] });
 
